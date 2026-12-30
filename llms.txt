@@ -1,0 +1,17 @@
+# EcoScape
+
+> Lawn care and landscaping business serving only Lake Ronkonkoma and Lake Grove, NY (Suffolk County, Long Island).
+
+- Services: lawn mowing, spring and fall cleanups, leaf removal, mulching, weeding, gardening, hedge and bush trimming, edging, snow plowing
+- Working days: Monday to Friday, year-round
+- Pricing: quoted per property; quotes are free with no obligation
+- Phone or text: Kyle 631-459-9648, Cooper 631-495-5920
+- Payment: Zelle, cash or check
+
+## Pages
+
+- [Home and quote form](https://ecoscape.online/)
+- [Lawn mowing](https://ecoscape.online/lawn-mowing/)
+- [Yard and leaf cleanups](https://ecoscape.online/yard-leaf-cleanup/)
+- [Mulching, weeding and gardening](https://ecoscape.online/mulching-gardening/)
+- [Snow plowing](https://ecoscape.online/snow-plowing/)
